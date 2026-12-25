@@ -1,0 +1,6 @@
+{
+  "name": "Facebook Glass",
+  "description": "LSPosed module that transforms Facebook's bottom navigation bar into a Liquid Glass floating capsule with AGSL refraction, Gaussian blur, spring indicator animations, and a live settings companion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
